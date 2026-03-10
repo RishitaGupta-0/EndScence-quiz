@@ -1,0 +1,319 @@
+Create a fully functional interactive website called:
+
+HOW WOULD YOU DIE IN A HORROR MOVIE?
+
+PROJECT GOAL
+This is a creepy but humorous personality quiz website. The website will ask users 7 random questions from a pool of 50 horror-themed multiple choice questions. After answering the questions, the website will calculate and show a funny but creepy result describing how the user would die (or survive) in a horror movie.
+
+The website must feel like a mini horror experience with suspenseful visuals and playful humor.
+
+---
+
+WEBSITE FEATURES
+
+1. Random Question System
+
+* Store 50 questions in a JavaScript array
+* Each question must contain:
+  question text
+  four answer options
+* When the quiz starts, randomly select 7 unique questions from the 50-question pool
+* Questions should appear one at a time
+* Display question number (Example: Question 3 of 7)
+
+2. Answer Selection
+
+* User selects one of the four options
+* After clicking an option, automatically move to the next question
+* Save the selected answers in memory
+
+3. Progress Indicator
+
+* Show a progress bar
+* Display percentage completed
+* Example: 42% complete
+
+4. Result Calculation
+   After the 7 questions are answered, calculate the result using a scoring system.
+
+Assign each option a hidden category score such as:
+curious
+brave
+reckless
+cautious
+funny
+
+Use the dominant category to determine the final result.
+
+5. Suspense Effect
+   Before revealing the result, show a loading screen for 2 seconds with text:
+
+"Analyzing your survival chances..."
+"Scanning horror movie survival patterns..."
+"Calculating your fate..."
+
+Then reveal the result dramatically.
+
+---
+
+DESIGN REQUIREMENTS
+
+The website must support DARK MODE and LIGHT MODE.
+
+DARK MODE
+background: black (#0a0a0a)
+accent color: deep blood red (#b30000)
+text: light gray or white
+button glow effect
+subtle fog animation background
+creepy shadow effects
+
+LIGHT MODE
+background: pale gray
+accent color: dark red
+text: dark gray
+keep spooky theme but readable
+
+Add a toggle button in the top corner to switch modes.
+
+---
+
+HOMEPAGE DESIGN
+
+Title (large horror style font):
+
+HOW WOULD YOU DIE IN A HORROR MOVIE?
+
+Subtitle:
+
+"Every horror movie has victims.
+Answer the questions and discover your fate."
+
+Add a large button:
+
+START THE QUIZ
+
+Optional: subtle lightning flash animation or floating fog.
+
+---
+
+QUIZ PAGE LAYOUT
+
+Display elements:
+
+Question number (example: Question 2 of 7)
+
+Question text
+
+Four answer buttons
+
+Progress bar at bottom
+
+Answer buttons should have hover effects.
+
+---
+
+RESULT PAGE
+
+Display:
+
+Result title
+Creepy but funny explanation
+Short survival advice
+Share result button
+Restart quiz button
+
+Example layout:
+
+RESULT:
+THE HERO WHO TRIPS
+
+Description:
+"You tried to save everyone like a true hero. Unfortunately, you tripped over something invisible while running from the monster."
+
+Advice:
+"Next time… watch your step."
+
+---
+
+TECHNOLOGY
+
+Use only:
+HTML
+CSS
+JavaScript
+
+File structure:
+
+index.html
+style.css
+script.js
+
+Ensure the website works on:
+desktop
+tablet
+mobile
+
+---
+
+QUESTION POOL (50 QUESTIONS)
+
+Store these in an array.
+
+1. You hear scratching behind the wall. What do you do?
+   A Break the wall open
+   B Knock on the wall
+   C Ignore it
+   D Leave the house immediately
+
+2. You find an old locked diary in the attic.
+   A Force it open
+   B Read it quietly
+   C Take photos of it
+   D Put it back
+
+3. The lights suddenly go out.
+   A Use phone flashlight
+   B Sit still
+   C Walk toward the noise
+   D Scream loudly
+
+4. You hear footsteps behind you at night.
+   A Turn around quickly
+   B Walk faster
+   C Start running
+   D Pretend nothing happened
+
+5. A mysterious stranger offers help.
+   A Accept immediately
+   B Ask questions
+   C Refuse politely
+   D Walk away quickly
+
+6. You discover a trapdoor in your house.
+   A Open it
+   B Call friends first
+   C Shine light inside
+   D Ignore it
+
+7. A creepy doll falls from a shelf.
+   A Pick it up
+   B Throw it away
+   C Leave the room
+   D Talk to it jokingly
+
+8. You hear whispering in an empty room.
+   A Investigate
+   B Record audio
+   C Close the door
+   D Run away
+
+9. Your phone suddenly shows "Unknown Caller".
+   A Answer it
+   B Ignore it
+   C Block the number
+   D Put phone on silent
+
+10. A door slowly opens by itself.
+    A Walk through it
+    B Close it
+    C Watch carefully
+    D Leave the area
+
+11. You find a strange key on the floor.
+    A Try it in every lock
+    B Keep it in pocket
+    C Throw it away
+    D Ignore it
+
+12. You hear a scream outside your house.
+    A Go outside
+    B Call police
+    C Lock the door
+    D Hide
+
+13. A fog covers the entire street.
+    A Explore it
+    B Watch from window
+    C Lock everything
+    D Run upstairs
+
+14. Your reflection moves slightly differently.
+    A Touch the mirror
+    B Step back slowly
+    C Cover the mirror
+    D Run away
+
+15. You find a mysterious book.
+    A Read it aloud
+    B Flip through pages
+    C Close it immediately
+    D Burn it
+
+(Continue storing all 50 questions exactly as defined in the question set.)
+
+---
+
+RESULT POOL (15 RESULTS)
+
+Store these results in an array.
+
+1 THE CURIOUS VICTIM
+Your curiosity is stronger than your survival instincts.
+
+2 THE HERO WHO TRIPS
+You try to save everyone but gravity wins.
+
+3 THE FIRST TO GO
+You ignored every warning sign.
+
+4 THE COMIC RELIEF
+You made jokes until the monster noticed you.
+
+5 THE MYSTERIOUS DISAPPEARANCE
+You vanish halfway through the story.
+
+6 THE SUSPICIOUS SURVIVOR
+You survive but everyone suspects you.
+
+7 THE OVERCONFIDENT EXPLORER
+You believe nothing can scare you.
+
+8 THE DOOR OPENER
+If a door says do not enter, you enter first.
+
+9 THE FLASHLIGHT INVESTIGATOR
+You investigate every noise with a tiny flashlight.
+
+10 THE WRONG PLACE WRONG TIME
+You were simply unlucky.
+
+11 THE PANIC RUNNER
+Your survival plan is running.
+
+12 THE UNLUCKY FRIEND
+You followed the wrong group.
+
+13 THE FINAL SURVIVOR
+Against all odds you survive the entire horror movie.
+
+14 THE PLOT TWIST CHARACTER
+You survive but reveal a shocking secret.
+
+15 THE GHOST STORY LEGEND
+You didn't survive but your story becomes legend.
+
+---
+
+ADDITIONAL FEATURES
+
+Add:
+
+Creepy hover animations
+Animated progress bar
+Smooth transitions
+Random question selection logic
+Result suspense loading screen
+Mobile responsive layout
+
+The final website should feel like a playful horror experience.
