@@ -14,7 +14,8 @@ export interface Question {
 export interface QuizResult {
   id: number;
   title: string;
-  description: string;
+  storyDescription: string;
+  causeOfDeath: string;
   advice: string;
 }
 
@@ -61,21 +62,21 @@ export const questionsPool: Question[] = [
 ];
 
 export const resultsPool: QuizResult[] = [
-  { id: 1, title: "THE CURIOUS VICTIM", description: "Your curiosity was stronger than your survival instincts. You just had to see what was making that noise in the basement.", advice: "Next time, let the mystery remain a mystery." },
-  { id: 2, title: "THE HERO WHO TRIPS", description: "You tried to save everyone like a true hero. Unfortunately, you tripped over a completely invisible branch while running from the monster.", advice: "Next time... watch your step and invest in better shoes." },
-  { id: 3, title: "THE FIRST TO GO", description: "You ignored literally every warning sign. The creepy locals? Ignored. The blood on the walls? 'Probably just paint.' You were doomed from scene one.", advice: "Take local legends seriously." },
-  { id: 4, title: "THE COMIC RELIEF", description: "You made jokes to lighten the mood until the monster noticed you. At least you died making everyone laugh.", advice: "Silence is golden when being hunted." },
-  { id: 5, title: "THE MYSTERIOUS DISAPPEARANCE", description: "You vanished halfway through the story. Nobody saw it happen, and they only found your flashlight.", advice: "Use the buddy system!" },
-  { id: 6, title: "THE SUSPICIOUS SURVIVOR", description: "You survived, but everyone left alive suspects YOU were the killer. Your alibis were terrible.", advice: "Work on your PR skills." },
-  { id: 7, title: "THE OVERCONFIDENT EXPLORER", description: "You believed nothing could scare you. You walked right into the lair, armed with nothing but sheer audacity.", advice: "A little fear keeps you alive." },
-  { id: 8, title: "THE DOOR OPENER", description: "If a door said 'DO NOT ENTER', you took it as a personal invitation. The monster didn't even have to hunt you.", advice: "Read the room. And the signs." },
-  { id: 9, title: "THE FLASHLIGHT INVESTIGATOR", description: "You investigated every single noise with a flickering, dying flashlight instead of turning on the main lights.", advice: "Change your batteries." },
-  { id: 10, title: "THE WRONG PLACE WRONG TIME", description: "You didn't do anything wrong. You were just delivering a pizza to the worst cabin in the woods at the worst possible time.", advice: "Maybe switch careers." },
-  { id: 11, title: "THE PANIC RUNNER", description: "Your entire survival plan was just running in a straight line while screaming. It worked until you ran out of breath.", "advice": "Cardio is important, but hiding works too." },
-  { id: 12, title: "THE UNLUCKY FRIEND", description: "You followed the wrong group of friends into the abandoned asylum. Peer pressure was your real demise.", advice: "Get better friends." },
-  { id: 13, title: "THE FINAL SURVIVOR", description: "Against all odds, you survived the entire horror movie. You were smart, resourceful, and ruthless.", advice: "Enjoy the sequel, because they're coming back." },
-  { id: 14, title: "THE PLOT TWIST CHARACTER", description: "You survived the whole night, only for the audience to find out YOU were working with the monster the whole time.", advice: "We see right through you." },
-  { id: 15, title: "THE GHOST STORY LEGEND", description: "You didn't survive, but the way you went out was so spectacular that teenagers will tell your story around campfires for decades.", advice: "At least you're famous now." }
+  { id: 1, title: "THE BASEMENT INVESTIGATOR", storyDescription: "You heard a faint scratching sound coming from the basement. Against every instinct, you grabbed your phone flashlight and descended the wooden stairs alone. 'It's probably just a raccoon,' you whispered to yourself. It wasn't a raccoon. By the time you realized what was down there, the basement door had already slammed shut behind you.", causeOfDeath: "Death by reckless curiosity. You investigated alone instead of calling for backup.", advice: "Next time, let the basement keep its secrets." },
+  { id: 2, title: "THE DOOR THAT SAID DO NOT ENTER", storyDescription: "There was a simple wooden door with peeling red paint. A faded sign read 'DO NOT ENTER.' You found this absolutely hilarious. Surely it was a prank or leftover from previous tenants. You laughed as you turned the knob. The laughter stopped immediately.", causeOfDeath: "Death by ignoring obvious warnings. You treated the horror like a joke.", advice: "When the sign says don't enter... maybe actually listen." },
+  { id: 3, title: "THE FLASHLIGHT HERO", storyDescription: "Every strange noise sent you creeping through the darkness with nothing but a dying flashlight. The battery flickered at the worst possible moments. 'I should have turned on the lights,' were your last thoughts as you stumbled directly into danger.", causeOfDeath: "Death by poor decision-making during an emergency. You had a choice and made the wrong one.", advice: "Sometimes the simplest solution is the right one." },
+  { id: 4, title: "THE CURSE READER", storyDescription: "You found the leather-bound book with mysterious symbols. You thought it would be fun to read some passages aloud. The sound of your own voice pronouncing those ancient words echoed through the empty house. And then... everything changed.", causeOfDeath: "Death by mocking forces you don't understand. You spoke what should have remained silent.", advice: "Some books are meant to stay closed." },
+  { id: 5, title: "THE NOISE INVESTIGATOR", storyDescription: "Every bump, every creak, every whisper led you deeper into the house. You couldn't resist. You HAD to know what was making each sound. By the time you realized you'd been lured room by room into a trap, there was nowhere left to run.", causeOfDeath: "Death by being methodically hunted. Your obsession with answers got you killed.", advice: "Sometimes not knowing is better than finding out." },
+  { id: 6, title: "THE PANIC RUNNER", storyDescription: "When the lights went out and the screaming started, you ran. You didn't think. You didn't plan. You just ran blindly through the dark, right toward the source of the noise. The irony? The exit was in the opposite direction.", causeOfDeath: "Death by panic. You let fear control your legs and your brain shut down.", advice: "Panicking is your own worst enemy." },
+  { id: 7, title: "THE OVERCONFIDENT EXPLORER", storyDescription: "You were so sure you were smarter than everyone who died before you. You had no weapons, no help, no real plan—just pure confidence that you could handle whatever came next. The monster appreciated the arrogance.", causeOfDeath: "Death by hubris. You walked into danger thinking you were different.", advice: "Every horror movie protagonist thought they were special too." },
+  { id: 8, title: "THE STRANGER TRUSTER", storyDescription: "A friendly stranger appeared just when you needed help most. You didn't question it. You followed them. By the time you realized they weren't actually friendly, you were already exactly where they wanted you to be.", causeOfDeath: "Death by blind trust. You believed the one person you shouldn't have.", advice: "If they appear too convenient... they probably are." },
+  { id: 9, title: "THE WRONG TURN WALKER", storyDescription: "You made a wrong turn down a hallway and suddenly you were lost in unfamiliar corridors. Each turn seemed to lead deeper into the darkness. You retraced your steps, but somehow... the way back had disappeared.", causeOfDeath: "Death by getting lost. The house became a maze with no exit.", advice: "Always know your escape route." },
+  { id: 10, title: "THE ATTIC DISCOVERER", storyDescription: "You found the hidden staircase leading to the attic. Nobody had told you about it. That should have been a sign. But you climbed anyway, pulled the cord for the light, and found something that made you understand—in that final moment—why it was hidden in the first place.", causeOfDeath: "Death by discovering something you weren't meant to find.", advice: "Some secrets were buried for a reason." },
+  { id: 11, title: "THE FRIEND FOLLOWER", storyDescription: "Your friend said, 'Follow me, I think I found the way out.' You didn't question them. You didn't have a better idea. You followed them straight into a dead end. Literally.", causeOfDeath: "Death by trusting the wrong person's judgment.", advice: "Think for yourself, even under pressure." },
+  { id: 12, title: "THE PHONE WAVER", storyDescription: "You were live-streaming the whole thing online, waving your phone around to show your followers how brave you were. You were so focused on getting good footage that you didn't notice the shadow in the background. Your last video got 10,000 views.", causeOfDeath: "Death by distraction. Your need for validation was your downfall.", advice: "Sometimes documenting reality gets in the way of surviving it." },
+  { id: 13, title: "THE FINAL SURVIVOR", storyDescription: "Against every odd, you survived the night. You were smart. You listened. You didn't investigate strange noises. You stayed quiet. You waited for daylight. As the sun rose and police sirens approached, you realized—you actually made it out alive.", causeOfDeath: "You didn't die. You were the one who learned to survive.", advice: "Congratulations, but expect a sequel." },
+  { id: 14, title: "THE PLOT TWIST SURVIVOR", storyDescription: "You made it to the end of the night. Everyone cheered as you emerged, bloodied but alive. That's when the detective revealed the security camera footage. You weren't a survivor. You were something far worse.", causeOfDeath: "You survived, but you were part of the horror all along.", advice: "The twist nobody saw coming." },
+  { id: 15, title: "THE LEGEND", storyDescription: "Your death was so spectacular, so theatrical, so utterly unforgettable that decades later, teenagers still tell your story around campfires. They got the details wrong, but they got the terror right. You became immortal—just not in the way you hoped.", causeOfDeath: "Death by becoming a legend. Your fate is now part of folklore.", advice: "At least you'll be remembered forever." }
 ];
 
 export function shuffle<T>(array: T[]): T[] {
@@ -104,13 +105,13 @@ export function calculateResult(answers: Answer[]): QuizResult {
     }
   }
 
-  // Map categories to specific results based on flavor
+  // Map categories to specific result IDs based on dominant trait
   const mapping: Record<Category, number[]> = {
-    curious: [1, 8, 9],
-    brave: [7, 13, 14],
-    reckless: [2, 3, 11],
-    cautious: [5, 6, 12],
-    funny: [4, 10, 15]
+    curious: [1, 5, 9],      // THE BASEMENT INVESTIGATOR, THE NOISE INVESTIGATOR, THE WRONG TURN WALKER
+    brave: [4, 11, 14],      // THE CURSE READER, THE FRIEND FOLLOWER, THE PLOT TWIST SURVIVOR
+    reckless: [2, 3, 7],     // THE DOOR THAT SAID DO NOT ENTER, THE FLASHLIGHT HERO, THE OVERCONFIDENT EXPLORER
+    cautious: [13, 15, 6],   // THE FINAL SURVIVOR, THE LEGEND, THE PANIC RUNNER
+    funny: [8, 10, 12]       // THE STRANGER TRUSTER, THE ATTIC DISCOVERER, THE PHONE WAVER
   };
 
   const possibleResults = mapping[dominantCategory];

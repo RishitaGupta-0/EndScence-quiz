@@ -1,9 +1,28 @@
 import { motion } from "framer-motion";
 import { useLocation } from "wouter";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useQuizStore } from "@/lib/store";
 import { Share2, RefreshCcw } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+
+function TypedText({ text, delay = 0 }: { text: string; delay?: number }) {
+  const [displayedText, setDisplayedText] = useState("");
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      let index = 0;
+      const interval = setInterval(() => {
+        setDisplayedText(text.slice(0, index + 1));
+        index++;
+        if (index > text.length) clearInterval(interval);
+      }, 30);
+      return () => clearInterval(interval);
+    }, delay);
+    return () => clearTimeout(timer);
+  }, [text, delay]);
+
+  return <span>{displayedText}</span>;
+}
 
 export default function Result() {
   const [_, setLocation] = useLocation();
@@ -62,7 +81,7 @@ export default function Result() {
            transition={{ delay: 1 }}
            className="text-sm md:text-lg font-bold text-muted-foreground uppercase tracking-widest mb-4"
         >
-          Result:
+          Your Fate:
         </motion.div>
 
         <motion.h1 
@@ -81,14 +100,21 @@ export default function Result() {
           transition={{ duration: 0.8, delay: 1.8 }}
         >
           <div>
-            <h3 className="text-xl text-muted-foreground font-semibold mb-2">Description:</h3>
-            <p className="text-xl md:text-2xl text-foreground font-medium leading-relaxed">
-              "{result.description}"
+            <h3 className="text-lg text-muted-foreground font-semibold mb-3 uppercase tracking-wide">Your Story:</h3>
+            <p className="text-lg md:text-xl text-foreground font-medium leading-relaxed italic">
+              "<TypedText text={result.storyDescription || result.description || ""} delay={2200} />"
             </p>
           </div>
           
           <div className="p-4 bg-primary/5 rounded-xl border border-primary/10">
-            <h3 className="text-lg text-primary font-bold mb-1">Survival Advice:</h3>
+            <h3 className="text-lg text-primary font-bold mb-2">Cause of Death:</h3>
+            <p className="text-base text-muted-foreground font-medium">
+              <TypedText text={result.causeOfDeath || ""} delay={2200 + ((result.storyDescription || result.description || "").length * 30)} />
+            </p>
+          </div>
+
+          <div className="p-4 bg-secondary/5 rounded-xl border border-secondary/10">
+            <h3 className="text-lg text-secondary font-bold mb-1">Final Advice:</h3>
             <p className="text-lg text-muted-foreground italic">
               "{result.advice}"
             </p>

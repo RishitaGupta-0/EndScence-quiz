@@ -1,0 +1,153 @@
+Modify the existing website project **"How Would You Die in a Horror Movie?"** with the following improvements.
+
+GOAL
+Improve the quiz logic so that:
+
+1. No question ever repeats during a quiz session.
+2. The result explains **how the user dies because of their foolish choices** in a funny but creepy way.
+3. The ending should feel like a short horror story.
+
+---
+
+NO QUESTION REPEAT SYSTEM
+
+Implement a system where:
+
+• There are 50 total questions stored in a JavaScript array.
+• When the quiz starts, randomly shuffle the question list.
+• Select the first 7 questions from the shuffled list.
+• Store them in a variable called `selectedQuestions`.
+
+Example logic:
+
+1. Shuffle the questions array using a random shuffle algorithm.
+2. Select the first 7 elements.
+3. Use these questions for the quiz.
+
+Important rule:
+During a quiz session, the same question must never appear twice.
+
+If the user restarts the quiz, reshuffle the array again so the next quiz has a different set of questions.
+
+---
+
+FOOLISH CHOICE TRACKING
+
+Each answer option must secretly belong to a behavior category.
+
+Example categories:
+
+* curious
+* reckless
+* brave
+* cautious
+* foolish
+* cowardly
+
+When the user selects an answer, increase the score of the related category.
+
+Example:
+
+Option A → reckless +1
+Option B → curious +1
+Option C → cautious +1
+Option D → foolish +1
+
+Store the scores in an object such as:
+
+scores = {
+curious: 0,
+reckless: 0,
+cautious: 0,
+foolish: 0,
+brave: 0
+}
+
+---
+
+DEATH RESULT SYSTEM
+
+At the end of the quiz:
+
+1. Determine the highest score category.
+2. Use that category to generate a death result.
+
+The result must explain:
+• What mistake the user made
+• How that mistake caused their death
+• A funny creepy twist
+
+---
+
+RESULT DISPLAY FORMAT
+
+Result screen layout:
+
+TITLE
+Example:
+"THE BASEMENT INVESTIGATOR"
+
+STORY DESCRIPTION
+Example:
+"You heard a strange noise in the basement and decided it was a brilliant idea to investigate alone. Armed with nothing but your phone flashlight and confidence, you walked downstairs... and that was the last decision you ever made."
+
+CAUSE OF DEATH
+Example:
+"Cause of death: Extreme curiosity mixed with poor life choices."
+
+SURVIVAL ADVICE
+Example:
+"Next time, when the basement makes noises… maybe let the basement keep its secrets."
+
+---
+
+SUSPENSE RESULT REVEAL
+
+Before showing the result, display a suspense screen for 2 seconds.
+
+Text animation sequence:
+
+Analyzing your decisions...
+Comparing with horror movie victims...
+Calculating your inevitable fate...
+
+Then reveal the result.
+
+---
+
+ADDITIONAL RESULT IDEAS
+
+Create funny creepy results such as:
+
+THE BASEMENT INVESTIGATOR
+THE DOOR THAT SAID "DO NOT ENTER"
+THE FLASHLIGHT HERO
+THE CURSE READER
+THE NOISE INVESTIGATOR
+THE PANIC RUNNER
+THE OVERCONFIDENT EXPLORER
+THE STRANGER TRUSTER
+THE WRONG TURN WALKER
+THE ATTIC DISCOVERER
+
+Each result must describe how the user's own foolish decisions led to their horror movie death.
+
+---
+
+EXTRA FEATURES
+
+Add:
+
+• Creepy typing animation for the result text
+• Restart quiz button
+• Random question order every time
+• Smooth transition between questions
+• Dramatic result reveal
+
+---
+
+FINAL EXPERIENCE
+
+The quiz should feel like:
+
+A spooky personality test where the user slowly realizes that their own choices are leading them directly toward their horror movie fate.
